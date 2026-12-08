@@ -2,9 +2,8 @@
 Laboratório independente de estudos e práticas em Application Security (AppSec), com foco em desenvolvimento seguro de aplicações web, Secure by Design e qualidade de software
 
 ## Objetivo
-Construir uma aplicação didática para estudar e demonstrar práticas de segurança
-desde a concepção, incluindo requisitos, controle de acesso, testes, auditoria
-e verificação automatizada.
+
+Construir uma aplicação baseadas em conceitos Secure By Design desde a sua concepção, com foco em segurança e "prontidão forense" desde o inicio do seu desenvolvimento, definindo mapeamento de riscos, arquitetura difinida com controles de acesso, criptografia e custodia de ações dentro do sistema, testes e regras recomendadas pela ISO e NIST como exemplo. Em qualidade de software utilizando metodologias, e diretrizes como as do Mps.br para construção de softwares de qualidade. Com o intuito de demonstrar de forma pratica habilidades técnicas e conceituais na área.
 
 ## Objetivos de aprendizagem
 - Compreender vulnerabilidades comuns em aplicações web.
