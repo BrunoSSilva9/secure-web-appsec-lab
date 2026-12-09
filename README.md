@@ -3,7 +3,7 @@ Laboratório independente de estudos e práticas em Application Security (AppSec
 
 ## Objetivo
 
-Construir uma aplicação baseadas em conceitos Secure By Design desde a sua concepção, arquitetura definida com controles de acesso, autenticação, testes, auditoria e propriedade de registro. Com o intuito de demonstrar de forma pratica habilidades técnicas e conceituais na área.
+Construir uma aplicação utilizando conceitos de Secure By Design desde a sua concepção, arquitetura definida com controles de acesso, autenticação, testes, auditoria e propriedade de registro de autoria. Com o intuito de demonstrar de forma pratica habilidades técnicas e conceituais na área.
 
 ## Objetivos de aprendizagem
 - Compreender vulnerabilidades comuns em aplicações web.
