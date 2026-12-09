@@ -3,7 +3,7 @@ Laboratório independente de estudos e práticas em Application Security (AppSec
 
 ## Objetivo
 
-Construir uma aplicação baseadas em conceitos Secure By Design desde a sua concepção, com foco em segurança e "prontidão forense" desde o inicio do seu desenvolvimento, definindo mapeamento de riscos, arquitetura difinida com controles de acesso, criptografia e custodia de ações dentro do sistema, testes e regras recomendadas pela ISO e NIST como exemplo. Em qualidade de software utilizando metodologias, e diretrizes como as do Mps.br para construção de softwares de qualidade. Com o intuito de demonstrar de forma pratica habilidades técnicas e conceituais na área.
+Construir uma aplicação baseadas em conceitos Secure By Design desde a sua concepção, arquitetura definida com controles de acesso, autenticação, testes, auditoria e propriedade de registro. Com o intuito de demonstrar de forma pratica habilidades técnicas e conceituais na área.
 
 ## Objetivos de aprendizagem
 - Compreender vulnerabilidades comuns em aplicações web.
@@ -13,11 +13,10 @@ Construir uma aplicação baseadas em conceitos Secure By Design desde a sua con
 - Integrar verificações de segurança ao processo de desenvolvimento.
 
 ## Escopo inicial
-A aplicação será independente de projetos acadêmicos ou comerciais de terceiros
-e utilizará exclusivamente dados fictícios.
+
 
 ## Stack inicial do laboratório
-TypeScript, Node.js e PostgreSQL. A escolha pode ser revista com justificativa técnica.
+
 
 ## Licença
 Código disponibilizado sob a licença MIT (consulte o arquivo LICENSE).
