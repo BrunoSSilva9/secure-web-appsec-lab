@@ -30,3 +30,32 @@ criar a conta na PortSwigger e abrir o tópico SQL Injection.
 
 
 
+Data e horário: 09/12/2026
+____________________________________________
+### Frente
+☐ LFD121  ✔️ PortSwigger  ☐ GitHub  ☐ Projeto
+____________________________________________
+
+## Objetivo da sessão
+Criar conta na Web Security Academy e visualizar o conteúdo das paginas principais
+____________________________________________
+Tempo planejado: 02 / Tempo realizado: 02h
+
+### Conteúdo estudado:
+Atuação da portswigger e as ferramentas e serviços oferecidos por ela, incluindo a WSA para aprendizado.
+ ________________________________________
+
+### O que consegui fazer?
+
+Criar e acessar minha conta da Academy Web Security e ver o conteúdo de formação das principaís trilhas de aprendizado, como a SQL Injection
+____________________________________________
+### O que aprendi e consigo explicar?
+As trilhas tem como objetivo trazer os conceitos das principais vulnerabilidades de ataques para aplicaçãoes web e após isso, fornece laboratórios de testes, para que possamos na prática visualizar como eles acontecem. 
+
+____________________________________________
+### Dúvidas / bloqueios
+
+nenhuma até o momento.
+____________________________________________
+### Próxima ação concreta
+Matricular-se no curso LFD121 da SS
