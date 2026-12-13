@@ -27,6 +27,5 @@ Código disponibilizado sob a licença MIT (consulte o arquivo LICENSE).
 - Anotações de laboratórios: docs/lab-notes/README.md
 
 ## Uso responsável
-Os testes serão realizados exclusivamente em laboratórios autorizados
-e ambientes sob controle.
+Os testes serão realizados em ambientes contolados exclusivamente com esta finalidade.
 
