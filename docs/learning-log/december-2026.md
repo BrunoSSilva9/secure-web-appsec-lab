@@ -56,7 +56,7 @@
 
 ---
 
-## 10/12/2026
+## 10-11/12/2026
 
 > ### Frente
 > ✔️ LFD121  ☐ PortSwigger  ☐ GitHub  ☐ Projeto
