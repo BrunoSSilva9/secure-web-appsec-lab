@@ -71,9 +71,11 @@
 >
 > ### O que consegui fazer?
 > Acessei a pagina inicial do curso e fiz a leitura das orientações, módulos e objetivos de aprendizado do mesmo.
+> Fiz minha matricula no LFD121, que tem validade de duração de 90 dias para conclusão.
 >
 > ### O que aprendi e consigo explicar?
 > Que o curso LFD121, foi criado pela OpenSSF e foi criado com o objetivo de contribuir na formação de profissionais com foco em segurança.
+ A MIT não possui uma clausula de revogação especifica, em pratica o terceiro tem direitos sobre a versão do codigo que ele obteve sobre esta licenca. versões futuras podem possuir outra licença atribuida pelo autor, que não altera as versões obtidas anteriormente com a MIT. O Broken Access Control esta na posição A01 do top list 2025 da OWASP, com a principal justificativa que em 100% das aplicações testadas foram encontradas algum tipo de controle de acesso quebrado, com informações sensíveis expostas a perfis que não deveriam ter acesso.
 >
 > ### Dúvidas / bloqueios
 > Como vou conseguir fazer as aulas do curso, com o conteúdo sendo inteiramente em inglês.

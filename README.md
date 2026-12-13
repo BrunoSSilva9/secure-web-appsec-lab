@@ -13,10 +13,10 @@ Construir uma aplicação utilizando abordagem de Secure By Design, arquitetura 
 - Integrar verificações de segurança ao processo de desenvolvimento.
 
 ## Escopo inicial
-
+A aplicação a ser desenvolvida será independente, sem vinculo com projetos acadêmicos ou de terceiros, com dados fictícios.
 
 ## Stack inicial do laboratório
-
+TypeScript, Node.js e PostgreSQL. A escolha pode ser revista com justificativa técnica.
 
 ## Licença
 Código disponibilizado sob a licença MIT (consulte o arquivo LICENSE).
